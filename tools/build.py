@@ -26,7 +26,7 @@ def page(title,body,meta=""):
     return '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>'+esc(title)+'</title>'+meta+'<link rel="stylesheet" href="/assets/style.css"></head><body><header><a href="/">PRFF · Research publications</a></header><main>'+body+'</main><footer><a href="https://zenodo.org/communities/prff/">Zenodo archive</a> · <a href="https://orcid.org/0009-0006-2468-0938">ORCID</a></footer></body></html>'
 def meta(k,v): return '<meta name="'+k+'" content="'+esc(v)+'">\n'
 def main():
-    records=json.loads(get("https://zenodo.org/api/communities/prff/records?size=100"))["hits"]
+    records=json.loads(pathlib.Path("config/publications.json").read_text(encoding="utf-8"))["hits"]
     if records["total"]!=len(records["hits"]): raise RuntimeError("Pagination required")
     found={}; urls=[BASE+"/"]
     for r in records["hits"]:
@@ -38,7 +38,12 @@ def main():
         pdfs=[f for f in r["files"] if f["key"].lower().endswith(".pdf")]
         if cid=="18814538": pdfs=[f for f in pdfs if f["key"].endswith("v3.pdf")]
         if len(pdfs)!=1: raise RuntimeError("Ambiguous PDF "+cid)
-        f=pdfs[0]; data=get(f["links"]["self"]); alg,digest=f["checksum"].split(":")
+        f=pdfs[0]; print("Downloading PDF",r["id"],f["key"],flush=True)
+        try: data=get(f["links"]["self"])
+        except Exception:
+            from urllib.parse import quote
+            data=get("https://zenodo.org/records/"+str(r["id"])+"/files/"+quote(f["key"],safe="")+"?download=1")
+        alg,digest=f["checksum"].split(":")
         if not data.startswith(b"%PDF-") or len(data)!=f["size"] or hashlib.new(alg,data).hexdigest()!=digest: raise RuntimeError("PDF integrity failure "+cid)
         path="papers/"+cid+"/"; pdf=path+str(r["id"])+".pdf"; (OUT/path).mkdir(parents=True,exist_ok=True); (OUT/pdf).write_bytes(data)
         title=m["title"]; doi=r["doi"]; date=m["publication_date"]; authors=[c["name"] for c in m["creators"]]; author="; ".join(authors); version=m.get("version",""); category="Legacy" if cid in LEGACY else "Current"
