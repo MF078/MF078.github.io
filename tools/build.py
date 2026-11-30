@@ -51,15 +51,15 @@ def main():
         abstract=''.join(plain(m["description"])).strip()
         body='<p class="label">'+category+' · Preprint</p><h1>'+esc(title)+'</h1><p>'+esc(author)+' · '+esc(date)+(' · Version '+esc(version) if version else '')+'</p><p><a href="/'+pdf+'">Full text (PDF)</a> · <a href="https://doi.org/'+esc(doi)+'">DOI: '+esc(doi)+'</a></p><h2>Abstract</h2><div class="abstract">'+esc(abstract)+'</div><p>License: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. <a href="https://doi.org/'+esc(r["conceptdoi"])+'">Version history</a>.</p>'
         write(path+"index.html",page(title,body,tags)); urls.append(BASE+"/"+path)
-        found[cid]=(title,date,path,doi)
+        found[cid]=(title,date,path,doi,pdf)
     if set(found)!=APPROVED: raise RuntimeError("Missing approved records: "+str(APPROVED-set(found)))
     body='<h1>Phase Relational Field Framework (PRFF)</h1><p>Matthew Alexander Firtl — Independent Researcher</p><p>Independent foundational physics research on the constitutive and phase-relational description of fields, matter, gravitation, and spacetime.</p><p><a href="https://orcid.org/0009-0006-2468-0938">ORCID</a> · <a href="https://zenodo.org/communities/prff/">Zenodo Community</a></p>'
     for cat in ("Current","Legacy"):
         body+='<h2>'+cat+' research</h2>'
         if cat=="Legacy": body+='<p>Earlier research preserved for historical continuity; not a statement of the current framework.</p>'
-        for cid,(title,date,path,doi) in sorted(found.items(),key=lambda x:x[1][1],reverse=True):
+        for cid,(title,date,path,doi,pdf) in sorted(found.items(),key=lambda x:x[1][1],reverse=True):
             if (cid in LEGACY)!=(cat=="Legacy"): continue
-            body+='<article><a href="/'+path+'">'+esc(title)+'</a><small>'+esc(date)+' · <a href="https://doi.org/'+esc(doi)+'">DOI</a></small></article>'
+            body+='<article><a href="/'+path+'">'+esc(title)+'</a><small>'+esc(date)+' · <a href="/'+esc(pdf)+'">Full text (PDF)</a> · <a href="https://doi.org/'+esc(doi)+'">DOI</a></small></article>'
     write("index.html",page("Phase Relational Field Framework",body))
     write("assets/style.css","body{max-width:850px;margin:auto;padding:36px 24px;font:18px/1.65 Georgia,serif;color:#202b36;background:white}a{color:#245681}header,footer{border-bottom:1px solid #ccd2d8;padding:14px 0;font:15px/1.5 system-ui}footer{border-top:1px solid #ccd2d8;border-bottom:0;margin-top:40px}h1{font-size:2rem;line-height:1.2;font-weight:normal}h2{font-weight:normal;margin-top:2em}article{padding:14px 0;border-bottom:1px solid #e1e5e9}small{display:block;color:#52606b}.abstract{white-space:pre-wrap}.label{font:14px system-ui;color:#52606b}")
     write("robots.txt","User-agent: *\nAllow: /\nSitemap: "+BASE+"/sitemap.xml\n")
