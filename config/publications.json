@@ -1,0 +1,539 @@
+{
+  "hits": {
+    "hits": [
+      {
+        "id": 22692806,
+        "conceptrecid": "21613054",
+        "doi": "10.5281/zenodo.22692806",
+        "conceptdoi": "10.5281/zenodo.21613054",
+        "status": "published",
+        "metadata": {
+          "title": "A Constitutive Field Derivation of the Shift Sector in a Lossless Continuous Carrier Vacuum",
+          "publication_date": "2026-09-10",
+          "description": "<p>Version 2.0 note:</p>\n<p><em>This revision clarifies the angular support of the translational Shift response in light of the full three-dimensional carrier-support formulation developed in the Maxwellian LC Carrier paper. The translation vector v determines the angular anisotropy of the induced Shift field, but does not restrict its spatial support, which remains defined over the full 4&pi; spherical Bulk domain.</em></p>\n<p>We derive the leading translational Shift response of the Signature Framework from the stationary three-dimensional Bulk field of a continuous, lossless carrier. An active uniform translation of the Bulk displacement profile produces the unique source-free first-order conjugate response H_Sh⁽&sup1;⁾ = v &times; D_B, subject to solenoidality, vanishing normal conjugate flux at the reaction surface, finite energy, and decay at spatial infinity. The translation vector v determines the angular orientation of the induced response but does not restrict its spatial support: the Shift field remains defined over the full 4&pi; spherical Bulk domain, with local angular modulation |H_Sh⁽&sup1;⁾| = vD_B sin &theta;. Because the stationary Bulk configuration has no conjugate component, its first-order inductive energy cross-term vanishes identically. The induced field nevertheless carries a first-order momentum-load density g_Sh⁽&sup1;⁾ = S_Sh⁽&sup1;⁾ / c&sup2;, whose integral over a spherical Omnidirectional Spherical Process-Load Domain is P_Sh⁽&sup1;⁾ = (4E_B / 3c&sup2;)v. The associated leading conjugate energy is therefore L_Sh⁽ᴴ⁾ = &frac12; P_Sh⁽&sup1;⁾ &middot; v = ⅔ E_B v&sup2; / c&sup2;. The coefficient &kappa;_Sh = 4E_B / (3c&sup2;) is identified strictly as a conjugate-sector response coefficient. Higher-order capacitive and stress closures are not included in this first-order field construction.</p>\n<p>This work constitutes Paper II of the Bulk&ndash;Shift&ndash;Spin development within the Signature Framework.</p>\n<p>Related Publications:<br>&ndash; Paper I (Bulk Sector): Firtl, M. A. (2026). A Constitutive Derivation of Stationary Bulk Fields from a Topological Boundary-Flux Invariant. Zenodo. doi: 10.5281/zenodo.21612107<br>&ndash; Foundation Lemma: Firtl, M. A. (2026). Foundation Lemma: Constitutional Principles and Nomenclature of the Signature Framework. Zenodo. doi: 10.5281/zenodo.20575293<br>&ndash; Maxwellian LC Carrier: Firtl, M. A. (2026). Maxwellian LC Carrier: An Electrodynamic Representation of G. Zenodo. doi: 10.5281/zenodo.22691514</p>",
+          "access_right": "open",
+          "creators": [
+            {
+              "name": "Firtl, Matthew Alexander",
+              "orcid": "0009-0006-2468-0938"
+            }
+          ],
+          "resource_type": {
+            "title": "Preprint",
+            "type": "publication",
+            "subtype": "preprint"
+          },
+          "license": {
+            "id": "cc-by-4.0"
+          },
+          "version": "2"
+        },
+        "files": [
+          {
+            "key": "A_Constitutive_Network_Derivation_of_the_Shift_Sector.pdf",
+            "size": 270486,
+            "checksum": "md5:cbffaa13b6ad0a735a778fc7e6d172e1",
+            "links": {
+              "self": "https://zenodo.org/api/records/22692806/files/A_Constitutive_Network_Derivation_of_the_Shift_Sector.pdf/content"
+            }
+          }
+        ]
+      },
+      {
+        "id": 22691514,
+        "conceptrecid": "22691513",
+        "doi": "10.5281/zenodo.22691514",
+        "conceptdoi": "10.5281/zenodo.22691513",
+        "status": "published",
+        "metadata": {
+          "title": "Maxwellian LC Carrier: A Coherent-Carrier Construction of the Inverse-Square Response and an Electrodynamic Representation of G",
+          "publication_date": "2026-09-10",
+          "description": "<p class=\"PDq2pG_selectionAnchorContainer\">This work develops the Maxwellian LC Carrier construction within the Phase Relational Field Framework (PRFF). The model treats the vacuum as a coherent three-dimensional LC phase carrier characterized by a native action scale Sₘ = e&sup2;Z₀, a limiting propagation speed c, and a primitive coherent carrier interval lₘ.</p>\n<p>Under explicitly stated geometric, repartition, and continuity assumptions, the construction derives a minimum effective transfer measure Aₘᵢₙ = 3lₘ&sup2;, a native carrier response J_lc = c&sup3;M/(3Sₘ), and an exterior inverse-square response</p>\n<p>g(r) = Gₘ M/r&sup2;,</p>\n<p>with</p>\n<p>Gₘ = c&sup3;lₘ&sup2;/(4&pi;Sₘ) = c&sup3;lₘ&sup2;/(4&pi;e&sup2;Z₀).</p>\n<p>The paper also derives a relative carrier coherence cutoff</p>\n<p>&lambda;ₘᵢₙ = 2(3 &minus; &radic;3)lₘ,</p>\n<p>and discusses the necessity of a primitive dimensional scale in any construction of an absolute length.</p>\n<p>The result is presented as a conditional weak-field carrier derivation rather than as a complete theory of gravitation. For the benchmark value lₘ = &radic;3 &times; 10⁻&sup3;⁵ m, the resulting coupling lies approximately 0.34% below the 2022 CODATA value of G; this residual is reported without assigning it a physical explanation.</p>",
+          "access_right": "open",
+          "creators": [
+            {
+              "name": "Firtl, Matthew Alexander",
+              "orcid": "0009-0006-2468-0938"
+            }
+          ],
+          "resource_type": {
+            "title": "Preprint",
+            "type": "publication",
+            "subtype": "preprint"
+          },
+          "license": {
+            "id": "cc-by-4.0"
+          },
+          "version": "1.0"
+        },
+        "files": [
+          {
+            "key": "Maxwellian_LC_Carrier_An_Electrodynamic_Representation_of_G.pdf",
+            "size": 277561,
+            "checksum": "md5:d993a6832f5a5927f38fdccaeb590ac3",
+            "links": {
+              "self": "https://zenodo.org/api/records/22691514/files/Maxwellian_LC_Carrier_An_Electrodynamic_Representation_of_G.pdf/content"
+            }
+          }
+        ]
+      },
+      {
+        "id": 22050425,
+        "conceptrecid": "18814538",
+        "doi": "10.5281/zenodo.22050425",
+        "conceptdoi": "10.5281/zenodo.18814538",
+        "status": "published",
+        "metadata": {
+          "title": "A Constitutive Representation of Linearized General Relativity via Spectral Log-Stiffness and Logarithmic Strain",
+          "publication_date": "2026-08-21",
+          "description": "<p>This preprint presents a formal constitutive representation of linearized general relativity in the weak-field regime. The metric perturbation is expressed through a logarithmic strain mapping of a positive-definite spectral stiffness tensor constructed via log-additive dyadic bands.</p>\n<p>The formulation preserves the harmonic-gauge linearized Einstein equations and retains the standard retarded Green-function structure. The Newtonian (Poisson) limit is explicitly recovered. A consistent bulk/shear (trace/traceless) decomposition is implemented within a unified spectral framework.</p>\n<p>The work does not propose a modification of general relativity and introduces no additional dynamical degrees of freedom. Its scope remains strictly restricted to the weak-field regime. Consolidated Version 3.0 extends the earlier formal constitutive framework by incorporating the explicit bulk normalization, the Shapiro time-delay validation, and the gravitomagnetic shift-sector mapping previously developed in companion works, while preserving the purely mathematical and non-ontological formulation established in Version 2.0.</p>",
+          "access_right": "open",
+          "creators": [
+            {
+              "name": "Firtl, Matthew Alexander",
+              "orcid": "0009-0006-2468-0938"
+            }
+          ],
+          "resource_type": {
+            "title": "Preprint",
+            "type": "publication",
+            "subtype": "preprint"
+          },
+          "license": {
+            "id": "cc-by-4.0"
+          },
+          "version": "3"
+        },
+        "files": [
+          {
+            "key": "Constitutive_Representation_of_Linearized_GR_via_Spectral_Log_Stiffness.pdf",
+            "size": 215142,
+            "checksum": "md5:ab1b2cd12f9f7269c87c015e32e7e9de",
+            "links": {
+              "self": "https://zenodo.org/api/records/22050425/files/Constitutive_Representation_of_Linearized_GR_via_Spectral_Log_Stiffness.pdf/content"
+            }
+          },
+          {
+            "key": "Constitutive_Representation_of_Linearized_General_Relativity_via_Spectral_Log_Stiffness_and_Logarithmic_Strain_v3.pdf",
+            "size": 290808,
+            "checksum": "md5:c46f401bc977fe0e86bd59f99529132f",
+            "links": {
+              "self": "https://zenodo.org/api/records/22050425/files/Constitutive_Representation_of_Linearized_General_Relativity_via_Spectral_Log_Stiffness_and_Logarithmic_Strain_v3.pdf/content"
+            }
+          }
+        ]
+      },
+      {
+        "id": 21966129,
+        "conceptrecid": "21966128",
+        "doi": "10.5281/zenodo.21966129",
+        "conceptdoi": "10.5281/zenodo.21966128",
+        "status": "published",
+        "metadata": {
+          "title": "Phase Relational Field Framework: Observer–Observed Non-Separability, Reaction Surfaces, and the Unsigned OSPLD",
+          "publication_date": "2026-08-16",
+          "description": "<p>The Phase Relational Field Framework (PRFF) presents a unified process ontology intended to connect quantum measurement, gravitational source accounting, and cosmological response as scale-dependent manifestations of a single, continuously maintained process. It does not replace the predictive formalisms of quantum mechanics or general relativity. In a checked constitutive specialization, the interaction-supporting carrier is represented as a continuous, lossless distributed LC medium with phase speed 1/&radic;(L₀C₀) and characteristic phase impedance Z₀ = &radic;(L₀/C₀). The familiar value Z₀ &asymp; 377 &Omega; follows only when L₀ and C₀ are identified with the measured electromagnetic-vacuum response; Z₀ alone does not constitute an absolute load or capacity bound.</p>\n<p>The central ontological proposition is that a localized entity is maintained through a reaction surface and that the same maintaining process continues beyond its localization boundary as an Omnidirectional Spherical Process-Load Domain (OSPLD). Its Gauss-surface process-load invariant is unsigned and additive. Microscopic quantum interactions may return signed, phase-, polarity-, and orientation-sensitive relational projections, whereas gravitational source accounting retains the unsigned cumulative magnitude. The signed-interaction/unsigned-gravity distinction therefore describes two coupling channels of one continuous process rather than separate quantum and gravitational substrates. The dynamical carrier-to-metric map remains to be derived; Einsteinian curvature, geodesics, and geodesic deviation are retained as macroscopic representation targets.</p>\n<p>The framework identifies three linked research programmes:</p>\n<ol>\n<li>\n<p>Quantum Statistics and Entanglement: PRFF proposes that topological repartition does not erase the relational phase organization of the parent process. Bell-type correlations may consequently arise from contextual, spatial-geometric sampling of an extended joint OSPLD rather than from action at a distance. A complete realization must derive a non-factorizable joint-response kernel and recover the Born rule, singlet correlations, the maximal CHSH value, and no-signalling under a setting-independent sampling measure.</p>\n</li>\n<li>\n<p>Horizon Dynamics and Coalescence: Event horizons are treated as candidate null reaction-surface limits at which local admission, phase relation, and carrier loading become extremal. Bilateral impedance matching and the condition &Gamma;H = 0 provide a conditional, mode-resolved description of reflectionless horizon coupling, while the symmetric Z₀/2 + Z₀/2 partition remains a constitutive ansatz. Binary coalescence is interpreted as a reciprocal phase-commutation transition between complete OSPLDs. The resulting carrier-stress transient is proposed as the source-level process whose transverse-traceless projection is represented macroscopically by the + and &times; gravitational-wave polarizations.</p>\n</li>\n<li>\n<p>Cosmological Background and the Hubble Tension: Under an Olbers-type shell accumulation model, an unsigned common-mode matter contribution may diverge with increasing sampling radius unless a separate nonlinear carrier-saturation law intervenes. Its large-scale asymptote could be represented gravitationally as an effective cosmological term rather than as a fundamental local repulsive force. Because cosmic dilution changes the cumulative load distribution, the associated saturation radius and effective cosmological response may drift with the scale factor. This supplies a concrete ontological mechanism to investigate as a possible contribution to the Hubble tension, rather than claiming its resolution in advance.</p>\n</li>\n</ol>\n<p>By separating derived relations, constitutive interpretations, working hypotheses, and theorem targets, PRFF establishes an explicit and falsifiable research architecture. Its principal open requirements are the derivation of a covariant carrier and boundary action, the carrier-to-metric map, the nonlinear saturation law, the joint quantum-response kernel, and quantitative confrontation with gravitational-wave and cosmological observations.</p>",
+          "access_right": "open",
+          "creators": [
+            {
+              "name": "Firtl, Matthew Alexander",
+              "orcid": "0009-0006-2468-0938"
+            }
+          ],
+          "resource_type": {
+            "title": "Preprint",
+            "type": "publication",
+            "subtype": "preprint"
+          },
+          "license": {
+            "id": "cc-by-4.0"
+          },
+          "version": "2.7"
+        },
+        "files": [
+          {
+            "key": "Phase_Relational_Field_Framework_v2_7.pdf",
+            "size": 574200,
+            "checksum": "md5:d2cb0a32af5e66deb14f8c249511692f",
+            "links": {
+              "self": "https://zenodo.org/api/records/21966129/files/Phase_Relational_Field_Framework_v2_7.pdf/content"
+            }
+          }
+        ]
+      },
+      {
+        "id": 21670672,
+        "conceptrecid": "21670671",
+        "doi": "10.5281/zenodo.21670672",
+        "conceptdoi": "10.5281/zenodo.21670671",
+        "status": "published",
+        "metadata": {
+          "title": "A Covariant Variational Architecture for the Carrier Action",
+          "publication_date": "2026-07-29",
+          "description": "<p class=\"PDq2pG_selectionAnchorContainer\">This paper formulates a covariant variational architecture for the continuous, lossless LC carrier of the Signature Framework. The stationary Bulk and leading translational Shift sectors are treated as configurations of a single constitutive field rather than as independent additive media. The carrier-frame field action is normalized by the constitutive relations D = C₀E and H = B/L₀.</p>\n<p>Evaluated on the actively translated Bulk configuration, the constitutive law reproduces the leading Shift response</p>\n<p>H_Sh^(1) = v &times; D_B,</p>\n<p>together with its anisotropic local energy density, constitutive momentum identity, and integrated response</p>\n<p>P_Sh^(1) = (4 E_Bulk / 3c&sup2;) v.</p>\n<p>The stationary Bulk flux invariant is retained explicitly. Conservation of this invariant over enclosing spherical representatives produces the Gauss-surface-like 1/r&sup2; dilution of the Omnidirectional Spherical Process-Load Domain (OSPLD), the corresponding 1/r⁴ energy-density profile, and finite exterior Bulk energy.</p>\n<p>For the closed-circulation Spin sector, the displacement flux is represented by a genuine spatial two-form and connected to the constitutive field through a first-order Lie-advection architecture. The Spin profile is determined by a leafwise Hodge&ndash;Neumann projection enforcing solenoidality, vanishing normal boundary flux, and orthogonality to harmonic Neumann modes. The circulation frequency is derived from a collective coordinate, so the reduced Spin action yields conservation of the canonical circulation momentum</p>\n<p>p_&alpha; = I_Sp^(H) &omega;</p>\n<p>rather than treating &omega; as an independently varied field.</p>\n<p>The reaction-world-tube action is retained explicitly but is not assigned an assumed microscopic surface equation of state. Consequently, covariant conservation of the total bulk-plus-boundary Hilbert tensor is formulated as a conditional completion statement. The paper therefore provides a mathematically controlled variational architecture for the carrier action while identifying the reaction-surface dynamics required for its full closure.</p>\n<p>This work constitutes Paper V of the Bulk&ndash;Shift&ndash;Spin development within the Signature Framework.</p>\n<p>Related Publications:</p>\n<ul>\n<li>Paper I &mdash; Bulk Sector: Firtl, M. A. (2026). A Constitutive Derivation of Stationary Bulk Fields from a Topological Boundary-Flux Invariant. Zenodo. doi: 10.5281/zenodo.21612107</li>\n<li>Paper II &mdash; Shift Sector: Firtl, M. A. (2026). A Constitutive Field Derivation of the Shift Sector in a Lossless Continuous Carrier Vacuum. Zenodo. doi: 10.5281/zenodo.21613055</li>\n<li>Paper III &mdash; Spin Sector: Firtl, M. A. (2026). A Constitutive Field Derivation of the Spin Sector as the Hodge-Projected Circulation of Advected Carrier Flux. Zenodo. doi: 10.5281/zenodo.21648295</li>\n<li>Paper IV &mdash; ADM Alignment: Firtl, M. A. (2026). Constitutive Alignment of Bulk, Shift, and Spin Process-Load Sectors with ADM Source Projections. Zenodo. doi: 10.5281/zenodo.21670272</li>\n<li>Foundation Lemma: Firtl, M. A. (2026). Foundation Lemma: Constitutional Principles and Nomenclature of the Signature Framework. Zenodo. doi: 10.5281/zenodo.20575293</li>\n</ul>",
+          "access_right": "open",
+          "creators": [
+            {
+              "name": "Firtl, Matthew Alexander",
+              "orcid": "0009-0006-2468-0938"
+            }
+          ],
+          "resource_type": {
+            "title": "Preprint",
+            "type": "publication",
+            "subtype": "preprint"
+          },
+          "license": {
+            "id": "cc-by-4.0"
+          }
+        },
+        "files": [
+          {
+            "key": "A_Covariant_Variational_Architecture_for_the_Carrier_Action.pdf",
+            "size": 354654,
+            "checksum": "md5:28ffd914935073cce7c47abe0831ae47",
+            "links": {
+              "self": "https://zenodo.org/api/records/21670672/files/A_Covariant_Variational_Architecture_for_the_Carrier_Action.pdf/content"
+            }
+          }
+        ]
+      },
+      {
+        "id": 21670272,
+        "conceptrecid": "21670271",
+        "doi": "10.5281/zenodo.21670272",
+        "conceptdoi": "10.5281/zenodo.21670271",
+        "status": "published",
+        "metadata": {
+          "title": "Constitutive Alignment of Bulk, Shift, and Spin Process-Load Sectors with ADM Source Projections",
+          "publication_date": "2026-07-29",
+          "description": "<p class=\"PDq2pG_selectionAnchorContainer\">This paper establishes a coordinate-consistent constitutive alignment between the Bulk, Shift, and Spin process-load sectors of the Signature Framework and the dominant ADM projections of an effective energy-momentum source tensor in the weak-field regime.</p>\n<p>The stationary Bulk energy density is assigned to the leading scalar energy channel. For the translational Shift sector, the field response derived in Paper II,</p>\n<p>H_Sh^(1) = v &times; D_B,</p>\n<p>is shown to generate a local anisotropic kinetic kernel. The resulting field momentum density satisfies the exact constitutive identity</p>\n<p>g_Sh^(1) = &part;&rho;_Sh^(H) / &part;v</p>\n<p>at fixed Bulk displacement field and spatial metric. This identifies the leading Shift ADM momentum projection directly from the carrier-field dynamics and establishes equality between the corresponding ADM energy flux and the carrier Poynting flux. Integration over the spherically symmetric Omnidirectional Spherical Process-Load Domain recovers</p>\n<p>P_Sh^(1) = (4 E_Bulk / 3c&sup2;) v.</p>\n<p>For the closed-circulation Spin sector derived in Paper III, a formal metric response is defined from the Hodge-Neumann projected Spin energy. Its conversion into the ADM spatial stress projection is shown to require the complete implicit metric variation of the projected profile and the sign conventions of a four-dimensional carrier action. The resulting hierarchy provides a precise interface between the previously derived constitutive carrier sectors and weak-field ADM source projections while clearly separating established field identities from action-dependent stress closure.</p>\n<p>This work constitutes Paper IV of the Bulk&ndash;Shift&ndash;Spin development within the Signature Framework.</p>\n<p>Related Publications:</p>\n<ul>\n<li>Paper I &mdash; Bulk Sector: Firtl, M. A. (2026). A Constitutive Derivation of Stationary Bulk Fields from a Topological Boundary-Flux Invariant. Zenodo. doi: 10.5281/zenodo.21612107</li>\n<li>Paper II &mdash; Shift Sector: Firtl, M. A. (2026). A Constitutive Field Derivation of the Shift Sector in a Lossless Continuous Carrier Vacuum. Zenodo. doi: 10.5281/zenodo.21613055</li>\n<li>Paper III &mdash; Spin Sector: Firtl, M. A. (2026). A Constitutive Field Derivation of the Spin Sector as the Hodge-Projected Circulation of Advected Carrier Flux. Zenodo. doi: 10.5281/zenodo.21648295</li>\n<li>Foundation Lemma: Firtl, M. A. (2026). Foundation Lemma: Constitutional Principles and Nomenclature of the Signature Framework. Zenodo. doi: 10.5281/zenodo.20575293</li>\n</ul>",
+          "access_right": "open",
+          "creators": [
+            {
+              "name": "Firtl, Matthew Alexander",
+              "orcid": "0009-0006-2468-0938"
+            }
+          ],
+          "resource_type": {
+            "title": "Preprint",
+            "type": "publication",
+            "subtype": "preprint"
+          },
+          "license": {
+            "id": "cc-by-4.0"
+          }
+        },
+        "files": [
+          {
+            "key": "Constitutive_Alignment_of_Bulk_Shift_Spin_Process_Load_Sectors_with_ADM_Source_Projections.pdf",
+            "size": 374597,
+            "checksum": "md5:4b4b67e03ccf07e188a9f51efe3e5b02",
+            "links": {
+              "self": "https://zenodo.org/api/records/21670272/files/Constitutive_Alignment_of_Bulk_Shift_Spin_Process_Load_Sectors_with_ADM_Source_Projections.pdf/content"
+            }
+          }
+        ]
+      },
+      {
+        "id": 21648295,
+        "conceptrecid": "21648294",
+        "doi": "10.5281/zenodo.21648295",
+        "conceptdoi": "10.5281/zenodo.21648294",
+        "status": "published",
+        "metadata": {
+          "title": "A Constitutive Field Derivation of the Spin Sector as the Hodge-Projected Circulation of Advected Carrier Flux",
+          "publication_date": "2026-07-28",
+          "description": "<p>This paper derives the leading Spin-sector response of the Signature Framework within a continuous, lossless LC carrier vacuum. Conditioned on a topologically nontrivial tubular defect with an S&sup1; core, an integral winding class n &isin; ℤ, and a localized circulation envelope a(x), the closed-circulation sector is constructed through local Lie-advection of the stationary Bulk displacement field D_B.</p>\n<p>Because the raw conjugate response q_n is not generally solenoidal, the physical response is obtained through a complete Hodge-Neumann projection. A scalar Neumann correction eliminates local divergence and normal boundary flux, while an explicit harmonic projection removes independently addable homogeneous Neumann modes. The resulting transverse response profile Q_n is unique within the finite-energy subspace orthogonal to these modes and yields the first-order Spin field H_Sp^(1) = &omega; Q_n.</p>\n<p>Structural orthogonality eliminates energy terms linear in the circulation frequency, establishing the quadratic conjugate Spin energy E_Sp^(H) = (1/2) I_Sp^(H) &omega;&sup2; and defining the constitutive circulation-inertia functional I_Sp^(H). A collective-coordinate reduction then gives the canonical circulation momentum p_&alpha; = I_Sp^(H) &omega;.</p>\n<p>This work constitutes Paper III of the Bulk-Shift-Spin development within the Signature Framework.</p>",
+          "access_right": "open",
+          "creators": [
+            {
+              "name": "Firtl, Matthew Alexander",
+              "orcid": "0009-0006-2468-0938"
+            }
+          ],
+          "resource_type": {
+            "title": "Preprint",
+            "type": "publication",
+            "subtype": "preprint"
+          },
+          "license": {
+            "id": "cc-by-4.0"
+          }
+        },
+        "files": [
+          {
+            "key": "A_Constitutive_Field_Derivation_of_the_Spin_Sector.pdf",
+            "size": 290253,
+            "checksum": "md5:5690f6587fec737292b8806273d4c80c",
+            "links": {
+              "self": "https://zenodo.org/api/records/21648295/files/A_Constitutive_Field_Derivation_of_the_Spin_Sector.pdf/content"
+            }
+          }
+        ]
+      },
+      {
+        "id": 21612107,
+        "conceptrecid": "21612106",
+        "doi": "10.5281/zenodo.21612107",
+        "conceptdoi": "10.5281/zenodo.21612106",
+        "status": "published",
+        "metadata": {
+          "title": "A Constitutive Derivation of Stationary Bulk Fields from a Topological Boundary-Flux Invariant",
+          "publication_date": "2026-07-26",
+          "description": "<p>This work develops the stationary Bulk sector of the Signature Framework from a conserved topological boundary-flux invariant. The modeled spatial region is the source-free exterior of a finite reaction surface. Within this domain, flux conservation across homologous enclosing surfaces gives rise to an Omnidirectional Spherical Process-Load Domain (OSPLD), in which the local radial flux density undergoes Gauss-surface-like (1/r^2) geometric dilution.</p>\n<p>The paper shows that the spherical OSPLD field is the unique minimum-energy representative of the prescribed flux class. Its associated local Bulk process-load density scales as (1/r^4), while its total exterior state-energy remains finite. The construction requires neither a point source nor a volumetric source within the modeled exterior domain.</p>\n<p>This work constitutes Paper I of the constitutive Bulk&ndash;Shift&ndash;Spin development of the Signature Framework and provides the stationary baseline for the subsequent kinematic sectors.</p>\n<p>The constitutional terminology and foundational definition of the OSPLD are established in:</p>\n<p>Firtl, M. A. (2026). <em>Foundation Lemma: Constitutional Principles and Nomenclature of the Signature Framework</em>. Zenodo. doi: 10.5281/zenodo.20575293</p>",
+          "access_right": "open",
+          "creators": [
+            {
+              "name": "Firtl, Matthew Alexander",
+              "orcid": "0009-0006-2468-0938"
+            }
+          ],
+          "resource_type": {
+            "title": "Preprint",
+            "type": "publication",
+            "subtype": "preprint"
+          },
+          "license": {
+            "id": "cc-by-4.0"
+          }
+        },
+        "files": [
+          {
+            "key": "A_Constitutive_Derivation_of_Stationary_Bulk_Fields_from_Topological_Boundary_Invariants.pdf",
+            "size": 260138,
+            "checksum": "md5:2d0d721baa4a388e52ea0732cd09bb28",
+            "links": {
+              "self": "https://zenodo.org/api/records/21612107/files/A_Constitutive_Derivation_of_Stationary_Bulk_Fields_from_Topological_Boundary_Invariants.pdf/content"
+            }
+          }
+        ]
+      },
+      {
+        "id": 20575293,
+        "conceptrecid": "20575292",
+        "doi": "10.5281/zenodo.20575293",
+        "conceptdoi": "10.5281/zenodo.20575292",
+        "status": "published",
+        "metadata": {
+          "title": "Foundation Lemma Constitutional Principles and Nomenclature of the Signature Framework",
+          "publication_date": "2026-06-07",
+          "description": "<p><strong>Foundation Lemma: Constitutional Principles and Nomenclature</strong></p>\n<p>This document establishes the foundational terminology, constitutional principles, and conceptual scope of the Signature Framework.</p>\n<p>The work does not propose new particles, forces, or modifications to established physical laws. Instead, it introduces a common language for describing interaction, carrier-mediated processes, reaction surfaces, carrier loading, and related structural concepts employed throughout subsequent framework developments.</p>\n<p>Particular emphasis is placed on process continuity, interaction primacy, finite coupling, observation as energetic interaction, and the distinction between localized configurations and distributed process-load domains.</p>\n<p>The document is intended as a constitutional reference and nomenclature framework rather than as a standalone predictive physical theory. Its primary purpose is to provide conceptual consistency and terminological clarity across later works, including developments involving reaction surfaces, carrier loading, OSPLD (Omnidirectional Spherical Process-Load Domains), constitutive gravity, inertial response, and related interaction-based interpretations.</p>",
+          "access_right": "open",
+          "creators": [
+            {
+              "name": "Firtl, Matthew Alexander",
+              "orcid": "0009-0006-2468-0938"
+            }
+          ],
+          "resource_type": {
+            "title": "Preprint",
+            "type": "publication",
+            "subtype": "preprint"
+          },
+          "license": {
+            "id": "cc-by-4.0"
+          }
+        },
+        "files": [
+          {
+            "key": "Constitutional_Principles_and_Nomenclature_of_the_Signature_Framework .pdf",
+            "size": 189730,
+            "checksum": "md5:51721be09369174029697b2f2555ac06",
+            "links": {
+              "self": "https://zenodo.org/api/records/20575293/files/Constitutional_Principles_and_Nomenclature_of_the_Signature_Framework%20.pdf/content"
+            }
+          }
+        ]
+      },
+      {
+        "id": 20575220,
+        "conceptrecid": "20575219",
+        "doi": "10.5281/zenodo.20575220",
+        "conceptdoi": "10.5281/zenodo.20575219",
+        "status": "published",
+        "metadata": {
+          "title": "Compton Reaction Surface and the Spectral Origin of Inertial Response",
+          "publication_date": "2026-06-07",
+          "description": "<p>This work presents a phenomenological scaling argument suggesting that inertial response may emerge from the interaction between accelerated motion and a spectrally structured electromagnetic vacuum.</p>\n<p>The paper introduces the concept of a Compton-scale reaction surface and explores how an acceleration-induced asymmetry in the sampled vacuum momentum flux naturally reproduces the scaling relation (F \\sim ma). The derivation is not intended as a complete microscopic theory of inertia, but as a constitutive consistency argument linking Compton-scale interaction, vacuum structure, and inertial response.</p>\n<p>Within the broader Signature Framework, this work represents one of the earliest developments of the reaction-surface concept. The interpretation presented here later motivated the introduction of carrier loading and the Omnidirectional Spherical Process-Load Domain (OSPLD), which became central structural elements of subsequent framework developments.</p>\n<p>&nbsp;</p>",
+          "access_right": "open",
+          "creators": [
+            {
+              "name": "Firtl, Matthew Alexander",
+              "orcid": "0009-0006-2468-0938"
+            }
+          ],
+          "resource_type": {
+            "title": "Preprint",
+            "type": "publication",
+            "subtype": "preprint"
+          },
+          "license": {
+            "id": "cc-by-4.0"
+          }
+        },
+        "files": [
+          {
+            "key": "Compton_Reaction_Surface_and_the_Spectral_Origin_of_Inertial_Response.pdf",
+            "size": 248265,
+            "checksum": "md5:28b86f776ef41f395f70ff75906dc093",
+            "links": {
+              "self": "https://zenodo.org/api/records/20575220/files/Compton_Reaction_Surface_and_the_Spectral_Origin_of_Inertial_Response.pdf/content"
+            }
+          }
+        ]
+      },
+      {
+        "id": 18977806,
+        "conceptrecid": "18977805",
+        "doi": "10.5281/zenodo.18977806",
+        "conceptdoi": "10.5281/zenodo.18977805",
+        "status": "published",
+        "metadata": {
+          "title": "Spectral Log-Stiffness of the Gravitational Vacuum: A Constitutive Framework for Emergent Acceleration",
+          "publication_date": "2026-03-12",
+          "description": "<p>This work proposes a constitutive interpretation of the gravitational vacuum in which spacetime is treated as a carrier medium characterized by bulk and deviatoric response modes.</p>\n<p>Within this framework the emergence of a characteristic acceleration scale is shown to follow from a stability condition of the carrier rather than from additional matter components. A simple spherically symmetric toy model demonstrates how a critical scale can arise from the constitutive properties of the vacuum response.</p>\n<p>The goal of the paper is not to provide a microscopic theory of the vacuum, but to isolate the macroscopic mechanism through which such an emergent scale may appear.</p>",
+          "access_right": "open",
+          "creators": [
+            {
+              "name": "Firtl, Matthew Alexander",
+              "orcid": "0009-0006-2468-0938"
+            }
+          ],
+          "resource_type": {
+            "title": "Preprint",
+            "type": "publication",
+            "subtype": "preprint"
+          },
+          "license": {
+            "id": "cc-by-4.0"
+          },
+          "version": "1.0"
+        },
+        "files": [
+          {
+            "key": "A_Constitutive_Framework_for_Emergent_Acceleration.pdf",
+            "size": 249878,
+            "checksum": "md5:3d20e5216fd6159f7f2c600f3d84f417",
+            "links": {
+              "self": "https://zenodo.org/api/records/18977806/files/A_Constitutive_Framework_for_Emergent_Acceleration.pdf/content"
+            }
+          }
+        ]
+      },
+      {
+        "id": 18846424,
+        "conceptrecid": "18846423",
+        "doi": "10.5281/zenodo.18846424",
+        "conceptdoi": "10.5281/zenodo.18846423",
+        "status": "published",
+        "metadata": {
+          "title": "Constitutive Representation of Shapiro Time Delay",
+          "publication_date": "2026-03-03",
+          "description": "<p>Version 4.0 validates the bulk-sector mapping of the logarithmic strain framework by deriving the Shapiro radar-echo time delay in the weak-field regime.</p>\n<p>Using a consistent isotropic bulk coupling, null propagation reproduces the standard logarithmic delay with the correct scaling and two-way geometry dependence.</p>\n<p>This version completes the weak-field validation set of the constitutive representation without modifying Einstein&rsquo;s equations.</p>",
+          "access_right": "open",
+          "creators": [
+            {
+              "name": "Firtl, Matthew Alexander",
+              "orcid": "0009-0006-2468-0938"
+            }
+          ],
+          "resource_type": {
+            "title": "Preprint",
+            "type": "publication",
+            "subtype": "preprint"
+          },
+          "license": {
+            "id": "cc-by-4.0"
+          }
+        },
+        "files": [
+          {
+            "key": "Constitutive Representation of Shapiro Time Delay.pdf",
+            "size": 134752,
+            "checksum": "md5:64a11951d75ffeb042486cb5751b7a43",
+            "links": {
+              "self": "https://zenodo.org/api/records/18846424/files/Constitutive%20Representation%20of%20Shapiro%20Time%20Delay.pdf/content"
+            }
+          }
+        ]
+      },
+      {
+        "id": 18846125,
+        "conceptrecid": "18846124",
+        "doi": "10.5281/zenodo.18846125",
+        "conceptdoi": "10.5281/zenodo.18846124",
+        "status": "published",
+        "metadata": {
+          "title": "Constitutive Representation of Gravitomagnetic Modes within the Logarithmic Strain Framework",
+          "publication_date": "2026-03-03",
+          "description": "<p>Version 3.0 extends the logarithmic strain representation of linearized general relativity by restoring the shift sector in a 3+1 weak-field decomposition.</p>\n<p>The gravitomagnetic potential is identified with the shift field, and its symmetric trace-free gradient generates a dynamical shear mode through the extrinsic curvature.</p>\n<p>The Lense&ndash;Thirring limit is recovered without introducing additional degrees of freedom or modifying Einstein&rsquo;s equations.</p>\n<p>This version provides constitutive coverage of all linearized source sectors (T00, T0i, Tij) in the weak-field regime.</p>",
+          "access_right": "open",
+          "creators": [
+            {
+              "name": "Firtl, Matthew Alexander",
+              "orcid": "0009-0006-2468-0938"
+            }
+          ],
+          "resource_type": {
+            "title": "Preprint",
+            "type": "publication",
+            "subtype": "preprint"
+          },
+          "license": {
+            "id": "cc-by-4.0"
+          }
+        },
+        "files": [
+          {
+            "key": "Constitutive Representation of Gravitomagnetic Modes.pdf",
+            "size": 165175,
+            "checksum": "md5:62df29b75b4e9600b0cdaa0c5a9d97d4",
+            "links": {
+              "self": "https://zenodo.org/api/records/18846125/files/Constitutive%20Representation%20of%20Gravitomagnetic%20Modes.pdf/content"
+            }
+          }
+        ]
+      },
+      {
+        "id": 18758282,
+        "conceptrecid": "18758281",
+        "doi": "10.5281/zenodo.18758282",
+        "conceptdoi": "10.5281/zenodo.18758281",
+        "status": "published",
+        "metadata": {
+          "title": "Gravity as a Carrier-Response Deformation: Weak-Field Formulation (Version 1.0)",
+          "publication_date": "2026-02-24",
+          "description": "<p>This document presents a Lorentz-invariant weak-field formulation in which gravity is interpreted as a carrier-response deformation of a coherent vacuum medium. The construction introduces no additional propagating gravitational degrees of freedom and reproduces the Newtonian limit under appropriate matching conditions.</p>\n<p>This version serves as a formal time-stamped foundational statement (Version 1.0).</p>",
+          "access_right": "open",
+          "creators": [
+            {
+              "name": "Firtl, Matthew Alexander",
+              "orcid": "0009-0006-2468-0938"
+            }
+          ],
+          "resource_type": {
+            "title": "Preprint",
+            "type": "publication",
+            "subtype": "preprint"
+          },
+          "license": {
+            "id": "cc-by-4.0"
+          },
+          "version": "1.0"
+        },
+        "files": [
+          {
+            "key": "Gravity_as_a_Carrier_Response_Deformation.pdf",
+            "size": 539168,
+            "checksum": "md5:481187d7febe70fe57f869301a8e1150",
+            "links": {
+              "self": "https://zenodo.org/api/records/18758282/files/Gravity_as_a_Carrier_Response_Deformation.pdf/content"
+            }
+          }
+        ]
+      }
+    ],
+    "total": 14
+  }
+}
